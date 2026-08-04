@@ -4,7 +4,8 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 60vh;
+  height: 50vh;
+  width: 100vw;
   background: linear-gradient(135deg, #6c63ff, #8ec5fc);
   color: white;
   text-align: center;
@@ -47,7 +48,7 @@
 
 .banner button:hover {
   background-color: orange;
-  transform: scale(1.75);
+  transform: scale(1.5);
 }
 
 /* Animation */
@@ -64,9 +65,9 @@
 }
 
 .words h2{
-  font-size: 1.9vw;
+  font-size: 40px;
   margin-bottom: 20px;
-  color: #333;
+  color: green;
   text-align: center;
   font-family: 'Handlee', cursive;
 }
@@ -81,11 +82,12 @@
 }
 
 .card {
-  width: 50%;
+  width: 90%;
   height: auto;
   border-radius: 8px;
   margin: 0 auto;
 }
+
 
 body h3 {
   font-size: 1.5rem;
