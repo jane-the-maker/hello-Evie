@@ -1,0 +1,97 @@
+/* Banner layout*/
+
+.banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  background: linear-gradient(135deg, #6c63ff, #8ec5fc);
+  color: white;
+  text-align: center;
+  animation: fadeUp is ease-out;
+}
+
+/* Banner content */
+.banner__content {
+  max-width: 600px;
+  padding: 0 5vw;
+}
+
+/* Text styling */
+.banner h1 {
+  font-size: 6vw;
+  font-family: handlee;
+  margin-bottom: 20px;
+}
+
+.banner p {
+  font-size: 3vw;
+  margin-bottom: 30px;
+  font-family: handlee;
+  color: yellow;
+}
+
+/* Button */
+.banner button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 40px 40px;
+  font-size: 1.99rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.banner button:hover {
+  background-color: orange;
+  transform: scale(1.75);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+.words h2{
+  font-size: 1.9vw;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+  font-family: 'Handlee', cursive;
+}
+
+.words p {
+  font-size: 1.6rem;
+  color: #666;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  font-family: 'Handlee', cursive;
+}
+
+.card {
+  width: 50%;
+  height: auto;
+  border-radius: 8px;
+  margin: 0 auto;
+}
+
+body h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #f209ee;
+  text-align: center;
+  font-family: 'Handlee', cursive;
+}
+
