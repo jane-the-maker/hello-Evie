@@ -82,12 +82,11 @@
 }
 
 .card {
-  width: 90%;
+  width: 500px;
   height: auto;
   border-radius: 8px;
-  margin: 20px auto;
+  margin: 0 auto;
 }
-
 
 body h3 {
   font-size: 1.5rem;
